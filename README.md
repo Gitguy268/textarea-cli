@@ -14,9 +14,7 @@
 
 </div>
 
-<!-- live-links -->
 **Project page:** [gitguy268.github.io/textarea-cli](https://gitguy268.github.io/textarea-cli/) · [textarea-cli.vercel.app](https://textarea-cli.vercel.app)
-<!-- /live-links -->
 
 ## Install with Homebrew
 
@@ -27,7 +25,6 @@ brew install gitguy268/tap/textarea-cli
 
 Installs the `text` command.
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Install [Go](https://go.dev/dl/) 1.27** or newer.
@@ -51,7 +48,6 @@ Installs the `text` command.
    ./text
    ./text buy milk
    ```
-<!-- run-steps:end -->
 
 ## Features
 
